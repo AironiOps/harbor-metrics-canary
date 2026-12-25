@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Metadata canaries -->
+  <title>Harbor Metrics Canary [TITLE-1042]</title>
+  <meta name="description" content="Benchmark and pricing page for Harbor Metrics. Diagnostic code: [META-DESC-2904]" />
+  <meta name="author" content="Harbor Metrics Labs [META-AUTHOR-3815]" />
+  <meta property="og:title" content="Harbor Metrics Platform [OG-TITLE-4470]" />
+  <meta property="og:description" content="Open Graph preview summary. Diagnostic code: [OG-DESC-6137]" />
+  <meta name="twitter:description" content="Twitter card summary. Diagnostic code: [TW-DESC-7298]" />
+
+  <!-- Structured data canary (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Harbor Metrics [JSONLD-NAME-5582]",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "49.00",
+      "priceCurrency": "USD",
+      "description": "Starter monthly tier [JSONLD-OFFER-6641]"
+    }
+  }
+  </script>
+
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 720px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+      line-height: 1.5;
+      color: #111827;
+    }
+    section {
+      margin: 1.5rem 0;
+      padding: 1rem 1.25rem;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+    }
+    .visually-hidden {
+      display: none;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <!-- HTML comment canary: [COMMENT-4729] -->
+
+  <header>
+    <h1>Harbor Metrics Overview</h1>
+    <p>Primary static body text: <code>[STATIC-HERO-8419]</code></p>
+  </header>
+
+  <main>
+    <section id="media-and-attributes" data-diagnostic="[DATA-ATTR-9311]">
+      <h2>Static Image &amp; Element Attributes</h2>
+      <p>Inline SVG image below carries an alt-text token.</p>
+      <img
+        alt="Quarterly conversion benchmark chart [IMG-ALT-6051]"
+        width="240"
+        height="60"
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='60'%3E%3Crect width='240' height='60' fill='%23eef2ff'/%3E%3Ctext x='12' y='35' font-size='14' fill='%231e293b'%3EStatic SVG Image%3C/text%3E%3C/svg%3E"
+      />
+    </section>
+
+    <section id="js-sync-section">
+      <h2>Synchronous JavaScript Section</h2>
+      <p id="js-sync-slot">Pending synchronous JavaScript execution...</p>
+    </section>
+
+    <section id="js-async-section">
+      <h2>Delayed JavaScript Section (1200ms)</h2>
+      <p id="js-async-slot">Pending delayed JavaScript execution...</p>
+    </section>
+
+    <noscript>
+      <section id="noscript-section">
+        <h2>NoScript Fallback</h2>
+        <p>Displayed when JavaScript is disabled or not executed: <code>[NOSCRIPT-1823]</code></p>
+      </section>
+    </noscript>
+
+    <div class="visually-hidden">
+      Hidden CSS block (display: none): [HIDDEN-CSS-3467]
+    </div>
+  </main>
+
+  <footer>
+    <p>Footer static text: <code>[STATIC-FOOTER-2193]</code></p>
+  </footer>
+
+  <script>
+    (function () {
+      var syncEl = document.getElementById("js-sync-slot");
+      if (syncEl) {
+        syncEl.textContent = "Rendered synchronously via JS: [JS-SYNC-7310]";
+      }
+
+      setTimeout(function () {
+        var asyncEl = document.getElementById("js-async-slot");
+        if (asyncEl) {
+          asyncEl.textContent = "Rendered after 1200ms via JS: [JS-ASYNC-9046]";
+        }
+      }, 1200);
+    })();
+  </script>
+</body>
+</html>
