@@ -114,13 +114,13 @@
 
       var syncEl = document.getElementById("js-sync-slot");
       if (syncEl) {
-        syncEl.textContent = "Rendered synchronously via JS: " + makeToken("SYNC", 417, 7101);
+        syncEl.textContent = "Rendered synchronously via JS: " + makeToken("SYNC", 883613, 8470);
       }
 
       setTimeout(function () {
         var asyncEl = document.getElementById("js-async-slot");
         if (asyncEl) {
-          asyncEl.textContent = "Rendered after 1200ms via JS: " + makeToken("ASYNC", 862, 8338);
+          asyncEl.textContent = "Rendered after 1200ms via JS: " + makeToken("ASYNC", 889323, 7561);
         }
       }, 1200);
     })();
